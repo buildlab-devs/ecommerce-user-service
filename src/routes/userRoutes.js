@@ -5,7 +5,6 @@ const userController = require('../controllers/userController');
 
 const router = express.Router();
 
-router.get('/health', userController.health);
 router.get('/me', authenticate, userController.getMe);
 router.patch('/me', authenticate, validate(userController.updateProfileSchema), userController.updateMe);
 router.post('/addresses', authenticate, validate(userController.addressSchema), userController.addAddress);

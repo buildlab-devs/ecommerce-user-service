@@ -97,10 +97,6 @@ async function removeWishlist(req, res, next) {
   }
 }
 
-async function health(_req, res) {
-  res.json({ success: true, service: 'user-service', status: 'ok' });
-}
-
 module.exports = {
   updateProfileSchema,
   addressSchema,
@@ -113,5 +109,4 @@ module.exports = {
   deleteAddress,
   addWishlist,
   removeWishlist,
-  health,
 };
